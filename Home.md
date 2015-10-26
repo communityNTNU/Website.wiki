@@ -23,5 +23,8 @@
 5. Market NTNU
 6. Map NTNU
 
+## 欠錢中
+希望大家可以贊助！
+
 ## 還有問題？
 直接從 Facebook 傳個訊息或是在 GitHub 上開個 Issue！
