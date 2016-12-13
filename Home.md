@@ -16,12 +16,12 @@
 我們是一個非正式的計畫，目前參與的人也都是因為想要做點改變，所以才利用自己有空的時間做事，也非常歡迎只想要對你有興趣的部分做點貢獻，不想要有什麼責任上包袱的幫忙！
 
 ## 專案們
-1. Course NTNU
-2. Survive NTNU
-3. Watch NTNU
-4. Calendar NTNU
-5. Market NTNU
-6. Map NTNU
+1. CourseNTNU
+2. SurviveNTNU
+3. WatchNTNU
+4. CalendarNTNU
+5. MarketNTNU
+6. MapNTNU
 
 ## 欠錢中
 希望大家可以贊助！
